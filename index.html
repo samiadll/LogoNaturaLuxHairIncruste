@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NaturaluxHair Logo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Logo principal -->
+    <div class="logo premium">
+      <svg
+        class="drop main-drop"
+        viewBox="0 0 200 200"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="goldGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fff7e6" />
+            <stop offset="35%" stop-color="#f2d7a0" />
+            <stop offset="65%" stop-color="#d3a55a" />
+            <stop offset="100%" stop-color="#b07a3d" />
+          </linearGradient>
+          <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow
+              dx="0"
+              dy="5"
+              stdDeviation="6"
+              flood-color="#b07a3d"
+              flood-opacity="0.3"
+            />
+          </filter>
+        </defs>
+        <path
+          d="M100 20
+               C125 55, 160 95, 160 130
+               C160 165, 130 185, 100 185
+               C70 185, 40 165, 40 130
+               C40 95, 75 55, 100 20 Z"
+          fill="url(#goldGradient)"
+          filter="url(#shadow)"
+        />
+      </svg>
+
+      <h1 class="brand-title">
+        <span class="brand-gold">Naturalux</span
+        ><span class="brand-hair">Hair</span>
+      </h1>
+      <p class="brand-sub">Logo principal</p>
+    </div>
+
+    <div class="separator-line"></div>
+
+    <!-- Logo secondaire (icône) -->
+    <div class="logo small">
+      <svg
+        class="drop icon-drop"
+        viewBox="0 0 200 200"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M100 20
+               C125 55, 160 95, 160 130
+               C160 165, 130 185, 100 185
+               C70 185, 40 165, 40 130
+               C40 95, 75 55, 100 20 Z"
+          fill="url(#goldGradient)"
+          filter="url(#shadow)"
+        />
+      </svg>
+
+      <h2 class="mini-title">
+        <span class="brand-gold">Naturalux</span
+        ><span class="brand-hair">Hair</span>
+      </h2>
+      <p class="brand-sub">Icône secondaire</p>
+    </div>
+  </body>
+</html>
